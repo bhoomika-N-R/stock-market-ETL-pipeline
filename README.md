@@ -273,6 +273,6 @@ The current pipeline performs batch ingestion of the API response. Watermark-bas
 
 Computer Science and Engineering | Data Engineering & AI
 
-GitHub: <https://github.com/bhoomika-N-R/stock-market-ETL-pipeline.git>
+GitHub: <https://github.com/bhoomika-N-R>
 
 LinkedIn: <https://www.linkedin.com/in/bhoomika-n-r-551628256/>
